@@ -1,5 +1,3 @@
-# REST API for Certinize's Back End
-
 ## Table of Contents
 
 - [Get Started](#get-started)
