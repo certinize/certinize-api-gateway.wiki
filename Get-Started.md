@@ -1,5 +1,3 @@
-# Get Started
-
 ## Authorization
 
 Authorization is a one-step process. You should be able to access most endpoints by attaching your wallet address to the `/users` endpoint as a path parameter and making an HTTP GET request.
