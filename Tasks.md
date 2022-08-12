@@ -381,6 +381,81 @@ JSON Response:
 
 ## Templates
 
+### Add eCertificate Template
+
+    - Method: POST
+    - Path: /templates
+    - Summary: Upload an e-Certificate template(s).
+
+**Request**
+
+There are no request parameters for this operation.
+
+Supported Media Types:
+
+- `multipart/form-data`
+
+**Response**
+
+Supported Media Types:
+
+- `application/json`
+
+**Response Status Codes**
+
+- 201 Response: The e-Certificate template(s) was uploaded.
+- 400 Response: Bad request syntax or unsuported method.
+
+**Examples**
+
+Request Header:
+
+```
+X-API-Key: 0ef3c43d-a3ac-52a1-938b-57cff7e60282
+```
+
+Form Data:
+
+```
+Key: image
+Value: C:/path/to/file/template1.png
+```
+
+HTTP Status Code:
+
+```
+201
+```
+
+JSON Response:
+
+```json
+{
+  "template_height": 1200,
+  "template_id": "1a62a09e-1a46-11ed-b3e0-00155d3fe822",
+  "template_name": "18a46f27-1a46-11ed-af20-00155d3fe822_wmPgJS8wq",
+  "template_path": "/certinize-bucket/18a46f27-1a46-11ed-af20-00155d3fe822_wmPgJS8wq",
+  "template_size": 379611,
+  "template_thumbnail_url": "https://ik.imagekit.io/certinize/tr:n-ik_ml_thumbnail/certinize-bucket/18a46f27-1a46-11ed-af20-00155d3fe822_wmPgJS8wq",
+  "template_url": "https://ik.imagekit.io/certinize/certinize-bucket/18a46f27-1a46-11ed-af20-00155d3fe822_wmPgJS8wq",
+  "template_width": 773
+}
+```
+
+For multiple file uploads, the response will contain a list of template metadata: 
+
+```json
+{
+  "templates": [
+    {
+      "template_height": 1200,
+      ...
+    }
+    ...
+  ]
+}
+```
+
 ### List Templates
 
     - Method: GET
