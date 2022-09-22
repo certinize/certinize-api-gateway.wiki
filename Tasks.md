@@ -387,7 +387,7 @@ X-API-Key: 0ef3c43d-a3ac-52a1-938b-57cff7e60282
 
 Request Path:
 
-```json
+```properties
 /fonts
 ```
 
