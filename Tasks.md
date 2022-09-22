@@ -2,7 +2,7 @@
 
 ## Generate eCertificate
 
-```json
+```properties
 - Method: POST
 - Path: /certificates
 - Summary: Generate an e-Certificate.
