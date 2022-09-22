@@ -27,7 +27,7 @@ Status:
 
 ```json
 201 Response: The e-Certificate(s) was created.
-400 Response: Bad request syntax or unsuported method.
+400 Response: Bad request syntax or unsupported method.
 ```
 
 **Examples**\
@@ -99,7 +99,7 @@ Status:
 
 ```json
 201 Response: The e-Certificate template configuration was created.
-400 Response: Bad request syntax or unsuported method.
+400 Response: Bad request syntax or unsupported method.
 ```
 
 **Examples**\
@@ -193,7 +193,7 @@ Status:
 
 ```json
 200 Response: The request was fulfilled.
-400 Response: Bad request syntax or unsuported method.
+400 Response: Bad request syntax or unsupported method.
 ```
 
 **Examples**\
@@ -281,7 +281,7 @@ Status:
 
 ```json
 200 Response: The request was fulfilled.
-400 Response: Bad request syntax or unsuported method.
+400 Response: Bad request syntax or unsupported method.
 ```
 
 **Examples**\
@@ -293,7 +293,7 @@ X-API-Key: 0ef3c43d-a3ac-52a1-938b-57cff7e60282
 
 Request Path:
 
-```json
+```properties
 /configurations
 ```
 
@@ -375,7 +375,7 @@ Status:
 
 ```json
 200 Response: The request was fulfilled.
-400 Response: Bad request syntax or unsuported method.
+400 Response: Bad request syntax or unsupported method.
 ```
 
 **Examples**\
@@ -441,7 +441,7 @@ Status:
 
 ```json
 202 Response: E-Certificate issuance request accepted.
-400 Response: Bad request syntax or unsuported method.
+400 Response: Bad request syntax or unsupported method.
 ```
 
 **Examples**\
@@ -519,7 +519,7 @@ Status:
 
 ```json
 201 Response: The e-Certificate template(s) was uploaded.
-400 Response: Bad request syntax or unsuported method.
+400 Response: Bad request syntax or unsupported method.
 ```
 
 **Examples**\
@@ -595,7 +595,7 @@ Status:
 
 ```json
 200 Response: The request was fulfilled.
-400 Response: Bad request syntax or unsuported method.
+400 Response: Bad request syntax or unsupported method.
 ```
 
 **Examples**\
@@ -659,7 +659,7 @@ Status:
 
 ```json
 200 Response: The user was successfully authorized.
-400 Response: Bad request syntax or unsuported method.
+400 Response: Bad request syntax or unsupported method.
 ```
 
 **Examples**\
