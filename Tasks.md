@@ -25,7 +25,7 @@ application/json
 **Response Status Codes**\
 Status:
 
-```json
+```sh
 201 Response: The e-Certificate(s) was created.
 400 Response: Bad request syntax or unsupported method.
 ```
@@ -53,7 +53,7 @@ Request Body:
 
 HTTP Status Code:
 
-```json
+```sh
 201
 ```
 
@@ -97,7 +97,7 @@ Supported Media Types:
 **Response Status Codes**\
 Status:
 
-```json
+```sh
 201 Response: The e-Certificate template configuration was created.
 400 Response: Bad request syntax or unsupported method.
 ```
@@ -135,7 +135,7 @@ Request Body:
 
 HTTP Status Code:
 
-```json
+```sh
 201
 ```
 
@@ -191,7 +191,7 @@ application/json
 **Response Status Codes**\
 Status:
 
-```json
+```sh
 200 Response: The request was fulfilled.
 400 Response: Bad request syntax or unsupported method.
 ```
@@ -211,7 +211,7 @@ Request Parameter:
 
 HTTP Status Code:
 
-```json
+```sh
 200
 ```
 
@@ -279,7 +279,7 @@ application/json
 **Response Status Codes**\
 Status:
 
-```json
+```sh
 200 Response: The request was fulfilled.
 400 Response: Bad request syntax or unsupported method.
 ```
@@ -299,7 +299,7 @@ Request Path:
 
 HTTP Status Code:
 
-```json
+```sh
 200
 ```
 
@@ -373,7 +373,7 @@ application/json
 **Response Status Codes**\
 Status:
 
-```json
+```sh
 200 Response: The request was fulfilled.
 400 Response: Bad request syntax or unsupported method.
 ```
@@ -393,7 +393,7 @@ Request Path:
 
 HTTP Status Code:
 
-```json
+```sh
 200
 ```
 
@@ -439,7 +439,7 @@ application/json
 **Response Status Codes**\
 Status:
 
-```json
+```sh
 202 Response: E-Certificate issuance request accepted.
 400 Response: Bad request syntax or unsupported method.
 ```
@@ -478,7 +478,7 @@ Request Body:
 
 HTTP Status Code:
 
-```json
+```sh
 202
 ```
 
@@ -504,7 +504,7 @@ JSON Response:
 Supported Media Types:
 
 ```properties
-multipart/form-data
+application/json
 ```
 
 **Response**\
@@ -517,7 +517,7 @@ application/json
 **Response Status Codes**\
 Status:
 
-```json
+```sh
 201 Response: The e-Certificate template(s) was uploaded.
 400 Response: Bad request syntax or unsupported method.
 ```
@@ -531,14 +531,17 @@ X-API-Key: 0ef3c43d-a3ac-52a1-938b-57cff7e60282
 
 Form Data:
 
-```properties
-Key: image
-Value: C:/path/to/file/template1.png
+```json
+{
+  "image": [
+    "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVQYV2NgYAAAAAMAAWgmWQ0AAAAASUVORK5CYII="
+  ]
+}
 ```
 
 HTTP Status Code:
 
-```json
+```sh
 201
 ```
 
@@ -593,7 +596,7 @@ application/json
 **Response Status Codes**\
 Status:
 
-```json
+```sh
 200 Response: The request was fulfilled.
 400 Response: Bad request syntax or unsupported method.
 ```
@@ -613,7 +616,7 @@ Request Parameter:
 
 HTTP Status Code:
 
-```json
+```sh
 200
 ```
 
@@ -657,7 +660,7 @@ application/json
 **Response Status Codes**\
 Status:
 
-```json
+```sh
 200 Response: The user was successfully authorized.
 400 Response: Bad request syntax or unsupported method.
 ```
@@ -677,7 +680,7 @@ Request Parameter:
 
 HTTP Status Code:
 
-```json
+```sh
 200
 ```
 
