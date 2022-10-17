@@ -1,6 +1,8 @@
-# Certificates
+#
 
-## Generate eCertificate
+## Certificates
+
+### Generate eCertificate
 
 ```properties
 - Method: POST
@@ -66,11 +68,79 @@ JSON Response:
       "certificate_url": "https://...",
       "file_id": "1k-UTikDkXmQomW28VYpWhQDgu2ced0uU",
       "recipient_name": "Juan Cruz",
-      "issuance_date": "2022-01-02"
+      "issuance_date": "2022-01-30"
     }
   ],
   "certificate_id": "36b91a30-16fb-11ed-8a9e-00155d3ecff4",
   "template_config_id": "e46286c6-2136-11ed-b1e8-00155d886c22"
+}
+```
+
+### Get Certificate
+
+```properties
+- Method: GET
+- Path: /certificates/{certificate_id:uuid}
+- Summary: Get a specific certificate.
+```
+
+**Request**\
+Path Parameters:
+
+```properties
+certificate_id:uuid
+```
+
+**Response**\
+Supported Media Types:
+
+```properties
+application/json
+```
+
+**Response Status Codes**\
+Status:
+
+```sh
+200 Response: The request was fulfilled.
+400 Response: Bad request syntax or unsupported method.
+```
+
+**Examples**\
+Request Header:
+
+```properties
+X-API-Key: 0ef3c43d-a3ac-52a1-938b-57cff7e60282
+```
+
+Request Parameter:
+
+```sh
+/configurations/36b91a30-16fb-11ed-8a9e-00155d3ecff4
+```
+
+HTTP Status Code:
+
+```sh
+200
+```
+
+JSON Response:
+
+```json
+{
+  "certificate_id": "36b91a30-16fb-11ed-8a9e-00155d3ecff4",
+  "template_config_id": "e46286c6-2136-11ed-b1e8-00155d886c22",
+  "certificate": {
+      "certificate": [
+          {
+              "certificate_url": "https://...",
+              "file_id": "1k-UTikDkXmQomW28VYpWhQDgu2ced0uU",
+              "recipient_name": "Juan Cruz",
+              "issuance_date": "2022-01-30"
+          }
+      ]
+  }
 }
 ```
 
