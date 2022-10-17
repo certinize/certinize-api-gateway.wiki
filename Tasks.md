@@ -635,12 +635,12 @@ JSON Response:
 
 ## Users
 
-### Auth Solana User
+### Auth User
 
 ```properties
 - Method: GET
 - Path: /users
-- Summary: Authorize Solana user.
+- Summary: Authorize and authenticate user.
 ```
 
 **Request**\
@@ -691,5 +691,74 @@ JSON Response:
   "wallet_address": "9ZNTfG4NyQgxy2SWjSiQoUyBPEvXT2xo7fKc5hPYYJ7b",
   "api_key": "e8e5725b-7f33-5bad-9438-e63bdbd2efea",
   "user_id": "5ca167d6-1654-11ed-908f-00155d3ecff4"
+}
+```
+
+### Verify User
+
+```properties
+- Method: POST
+- Path: /users
+- Summary: Verify user.
+```
+
+**Request**\
+Supported Media Types:
+
+```properties
+application/json
+```
+
+**Response**\
+Supported Media Types:
+
+```properties
+application/json
+```
+
+**Response Status Codes**\
+Status:
+
+```sh
+201 Response: The verification request was delivered.
+400 Response: Bad request syntax or unsupported method.
+```
+
+**Examples**\
+Request Header:
+
+```properties
+X-API-Key: 0ef3c43d-a3ac-52a1-938b-57cff7e60282
+```
+
+Request Body:
+
+```json
+{
+  "pubkey": "B7KNk9UWUGjg89NrmuCvuzNc9dNrmQYCQtcQB525a8HU",
+  "info_link": "https://trends.google.com/trends/explore?q=mseuf&geo=PH",
+  "official_website": "https://mseuf.edu.ph/",
+  "official_email": "ictd@mseuf.edu.ph",
+  "organization_id": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVQYV2NgYAAAAAMAAWgmWQ0AAAAASUVORK5CYII=",
+  "approved": false
+}
+```
+
+HTTP Status Code:
+
+```sh
+201
+```
+
+JSON Response:
+
+```json
+{
+  "pubkey": "B7KNk9UWUGjg89NrmuCvuzNc9dNrmQYCQtcQB525a8HU",
+  "info_link": "https://trends.google.com/trends/explore?q=mseuf&geo=PH",
+  "official_website": "https://mseuf.edu.ph/",
+  "official_email": "ictd@mseuf.edu.ph",
+  "organization_id": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVQYV2NgYAAAAAMAAWgmWQ0AAAAASUVORK5CYII=",
+  "approved": false
 }
 ```
