@@ -772,7 +772,7 @@ JSON Response:
 ```properties
 - Method: POST
 - Path: /users
-- Summary: Verify user.
+- Summary: Request for user to be verified.
 ```
 
 **Request**\
